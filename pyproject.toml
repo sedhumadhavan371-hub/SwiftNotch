@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swiftnotch"
+version = "1.0.0"
+description = "Lightweight Windows Dynamic Island & Sung Jin-Woo System productivity hub built with PySide6."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [
+    { name = "SwiftNotch Contributors" },
+]
+keywords = ["windows", "dynamic-island", "notch", "pyside6", "productivity", "liquid-glass", "solo-leveling"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: Microsoft :: Windows :: Windows 10",
+    "Operating System :: Microsoft :: Windows :: Windows 11",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Desktop Environment",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "PySide6-Essentials>=6.8.0",
+    "Flask>=3.0.0",
+    "qrcode>=8.0",
+    "Pillow>=10.0.0",
+    "psutil>=5.9.0",
+    "pycaw>=20240210",
+    "comtypes>=1.4.0",
+    "screen-brightness-control>=0.24.0",
+    "pywin32>=308",
+    "winrt-runtime>=3.0.0",
+    "winrt-Windows.Foundation>=3.0.0",
+    "winrt-Windows.Foundation.Collections>=3.0.0",
+    "winrt-Windows.Media.Control>=3.0.0",
+    "winrt-Windows.Storage.Streams>=3.0.0",
+    "nvidia-ml-py>=12.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pyinstaller>=6.0.0",
+]
+
+[project.gui-scripts]
+swiftnotch = "swiftnotch.app:main"
+
+[project.urls]
+Homepage = "https://github.com/sedhumadhavan371-hub/SwiftNotch"
+Repository = "https://github.com/sedhumadhavan371-hub/SwiftNotch"
+Issues = "https://github.com/sedhumadhavan371-hub/SwiftNotch/issues"
+Changelog = "https://github.com/sedhumadhavan371-hub/SwiftNotch/blob/main/CHANGELOG.md"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["swiftnotch*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
